@@ -1,285 +1,19 @@
 {
-  "updated": "2026-11-28",
-  "total": 136,
-  "countries": 9,
+  "updated": "2026-11-29",
+  "total": 45,
+  "countries": 2,
   "sources": [
-    "Amazon.co.uk",
-    "Amazon.de",
     "Amazon.es",
-    "Amazon.it",
-    "Amazon.pl",
-    "Mi Store (CZ)",
-    "Mi Store (DE)",
-    "Mi Store (ES)",
-    "Mi Store (FR)",
-    "Mi Store (IT)",
-    "Mi Store (NL)",
-    "Mi Store (PL)",
-    "Mi Store (RO)"
+    "Amazon.nl"
   ],
   "prices": [
-    {
-      "product_name": "POCO F8 Ultra",
-      "platform": "Mi Store (CZ)",
-      "country_code": "CZ",
-      "currency": "CZK",
-      "price": 16574.0,
-      "timestamp": "2026-11-28 16:02:26",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO X8 Pro",
-      "platform": "Mi Store (CZ)",
-      "country_code": "CZ",
-      "currency": "CZK",
-      "price": 11999.0,
-      "timestamp": "2026-11-28 16:02:35",
-      "is_official": true
-    },
-    {
-      "product_name": "Redmi Note 15 Pro 5G",
-      "platform": "Mi Store (CZ)",
-      "country_code": "CZ",
-      "currency": "CZK",
-      "price": 8999.0,
-      "timestamp": "2026-11-28 16:01:47",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 15T",
-      "platform": "Mi Store (CZ)",
-      "country_code": "CZ",
-      "currency": "CZK",
-      "price": 9999.0,
-      "timestamp": "2026-11-28 16:01:24",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 15T Pro",
-      "platform": "Mi Store (CZ)",
-      "country_code": "CZ",
-      "currency": "CZK",
-      "price": 12999.0,
-      "timestamp": "2026-11-28 16:01:33",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T",
-      "platform": "Mi Store (CZ)",
-      "country_code": "CZ",
-      "currency": "CZK",
-      "price": 12999.0,
-      "timestamp": "2026-11-28 16:01:06",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T Pro",
-      "platform": "Mi Store (CZ)",
-      "country_code": "CZ",
-      "currency": "CZK",
-      "price": 18999.0,
-      "timestamp": "2026-11-28 16:01:15",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO F7",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 449.9,
-      "timestamp": "2026-11-28 15:46:51",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO F7 Pro",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 429.9,
-      "timestamp": "2026-11-28 15:47:04",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO F8 Ultra",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 649.9,
-      "timestamp": "2026-11-28 15:46:32",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO X8 Pro",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 419.9,
-      "timestamp": "2026-11-28 15:46:41",
-      "is_official": true
-    },
-    {
-      "product_name": "Poco C81 Pro Smartphone 4GB",
-      "platform": "Amazon.de",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 100.76,
-      "timestamp": "2026-11-28 15:42:10"
-    },
-    {
-      "product_name": "Redmi Note 14 Pro 5G",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 399.9,
-      "timestamp": "2026-11-28 15:47:14",
-      "is_official": true
-    },
-    {
-      "product_name": "Redmi Note 15 Pro 5G",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 399.9,
-      "timestamp": "2026-11-28 15:46:08",
-      "is_official": true
-    },
-    {
-      "product_name": "Redmi Note 15 Pro+ 5G",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 369.9,
-      "timestamp": "2026-11-28 15:46:19",
-      "is_official": true
-    },
-    {
-      "product_name": "XIAOMI Poco M8 Pro 5G 8+256GB",
-      "platform": "Amazon.de",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 226.75,
-      "timestamp": "2026-11-28 15:42:10"
-    },
-    {
-      "product_name": "XIAOMI REDMI A7 Pro Smartphone 4+ 128GB",
-      "platform": "Amazon.de",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 92.35,
-      "timestamp": "2026-11-28 15:42:10"
-    },
-    {
-      "product_name": "XIAOMI REDMI A7 Pro Smartphone 4+ 64GB",
-      "platform": "Amazon.de",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 83.95,
-      "timestamp": "2026-11-28 15:42:10"
-    },
-    {
-      "product_name": "XIAOMI REDMI A7 Pro Smartphone 4+128GB",
-      "platform": "Amazon.de",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 92.35,
-      "timestamp": "2026-11-28 15:42:10"
-    },
-    {
-      "product_name": "Xiaomi 15T",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 649.9,
-      "timestamp": "2026-11-28 15:45:46",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 15T Pro",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 799.9,
-      "timestamp": "2026-11-28 15:45:57",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17 Ultra",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 1499.9,
-      "timestamp": "2026-11-28 15:45:16",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 599.9,
-      "timestamp": "2026-11-28 15:45:25",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T Pro",
-      "platform": "Mi Store (DE)",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 699.9,
-      "timestamp": "2026-11-28 15:45:34",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi REDMI 17 128GB",
-      "platform": "Amazon.de",
-      "country_code": "DE",
-      "currency": "EUR",
-      "price": 142.02,
-      "timestamp": "2026-11-28 15:42:10"
-    },
     {
       "product_name": "POCO C95 Pro Smartphone 8+256GB",
       "platform": "Amazon.es",
       "country_code": "ES",
       "currency": "EUR",
       "price": 209.9,
-      "timestamp": "2026-11-28 15:43:08"
-    },
-    {
-      "product_name": "POCO F7",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 499.99,
-      "timestamp": "2026-11-28 15:51:24",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO F7 Pro",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 599.99,
-      "timestamp": "2026-11-28 15:51:34",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO F8 Ultra",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 649.99,
-      "timestamp": "2026-11-28 15:51:02",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO X8 Pro",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 379.99,
-      "timestamp": "2026-11-28 15:51:10",
-      "is_official": true
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "Redmi 15C 5G Mint Green 4GB",
@@ -287,34 +21,7 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 123.14,
-      "timestamp": "2026-11-28 15:43:08"
-    },
-    {
-      "product_name": "Redmi Note 14 Pro 5G",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 399.99,
-      "timestamp": "2026-11-28 15:51:45",
-      "is_official": true
-    },
-    {
-      "product_name": "Redmi Note 15 Pro 5G",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 399.99,
-      "timestamp": "2026-11-28 15:50:40",
-      "is_official": true
-    },
-    {
-      "product_name": "Redmi Note 15 Pro+ 5G",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 399.99,
-      "timestamp": "2026-11-28 15:50:50",
-      "is_official": true
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "XIAOMI 15T Pro Smartphone 12+512GB",
@@ -322,7 +29,7 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 571.03,
-      "timestamp": "2026-11-28 15:43:08"
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "XIAOMI 17T Smartphone 12+256GB",
@@ -330,7 +37,7 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 412.4,
-      "timestamp": "2026-11-28 15:43:08"
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "XIAOMI POCO C81 Pro Smartphone 4+256 GB",
@@ -338,23 +45,7 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 101.98,
-      "timestamp": "2026-11-28 15:43:08"
-    },
-    {
-      "product_name": "XIAOMI POCO F7 Pro 12+256GB",
-      "platform": "Amazon.es",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 495.79,
-      "timestamp": "2026-11-28 15:43:22"
-    },
-    {
-      "product_name": "XIAOMI POCO F7 Smartphone 12+512GB",
-      "platform": "Amazon.es",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 413.14,
-      "timestamp": "2026-11-28 15:43:22"
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "XIAOMI POCO F8 Ultra Smartphone 16+512GB",
@@ -362,7 +53,7 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 701.65,
-      "timestamp": "2026-11-28 15:43:08"
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "XIAOMI POCO M8 Pro 5G Smartphone 12+512GB",
@@ -370,50 +61,15 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 294.21,
-      "timestamp": "2026-11-28 15:43:08"
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
-      "product_name": "XIAOMI POCO X8 Pro Smartphone 12+512GB",
+      "product_name": "XIAOMI Redmi Note 11S - Smartphone 6+128GB",
       "platform": "Amazon.es",
       "country_code": "ES",
       "currency": "EUR",
-      "price": 347.1,
-      "timestamp": "2026-11-28 15:43:22"
-    },
-    {
-      "product_name": "XIAOMI POCO X8 Pro Smartphone 8+256GB",
-      "platform": "Amazon.es",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 314.04,
-      "timestamp": "2026-11-28 15:43:22"
-    },
-    {
-      "product_name": "Xiaomi 15T",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 649.99,
-      "timestamp": "2026-11-28 15:50:21",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 15T Pro",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 899.99,
-      "timestamp": "2026-11-28 15:50:31",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17 Ultra",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 1499.99,
-      "timestamp": "2026-11-28 15:49:51",
-      "is_official": true
+      "price": 179.99,
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "Xiaomi 17 Ultra Smartphone 16+512 GB",
@@ -421,25 +77,7 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 1156.94,
-      "timestamp": "2026-11-28 15:43:08"
-    },
-    {
-      "product_name": "Xiaomi 17T",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 499.99,
-      "timestamp": "2026-11-28 15:50:02",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T Pro",
-      "platform": "Mi Store (ES)",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 649.99,
-      "timestamp": "2026-11-28 15:50:11",
-      "is_official": true
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "Xiaomi 18 Pro 12+512 GB",
@@ -447,15 +85,7 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 1114.88,
-      "timestamp": "2026-11-28 15:43:08"
-    },
-    {
-      "product_name": "Xiaomi Celular Poco C71 3GB",
-      "platform": "Amazon.es",
-      "country_code": "ES",
-      "currency": "EUR",
-      "price": 168.0,
-      "timestamp": "2026-11-28 15:43:22"
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "Xiaomi POCO C71 4G Smartphone 4GB",
@@ -463,7 +93,7 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 180.0,
-      "timestamp": "2026-11-28 15:43:08"
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "Xiaomi Poco C75 4G Black-Smartphone 6+128GB",
@@ -471,7 +101,7 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 173.0,
-      "timestamp": "2026-11-28 15:43:08"
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "Xiaomi REDMI 15C Smartphone 4+256GB",
@@ -479,7 +109,7 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 131.4,
-      "timestamp": "2026-11-28 15:43:08"
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "Xiaomi Redmi 15C - 4+256GB",
@@ -487,7 +117,7 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 131.4,
-      "timestamp": "2026-11-28 15:43:08"
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
       "product_name": "Xiaomi Redmi 17 5G 4+128GB",
@@ -495,705 +125,247 @@
       "country_code": "ES",
       "currency": "EUR",
       "price": 214.87,
-      "timestamp": "2026-11-28 15:43:08"
+      "timestamp": "2026-11-29 15:45:12"
     },
     {
-      "product_name": "POCO F7 Pro",
-      "platform": "Mi Store (FR)",
-      "country_code": "FR",
+      "product_name": "POCO C71 Smartphone 4 + 128 GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
       "currency": "EUR",
-      "price": 459.0,
-      "timestamp": "2026-11-28 15:49:28",
-      "is_official": true
+      "price": 169.99,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "POCO F8 Ultra",
-      "platform": "Mi Store (FR)",
-      "country_code": "FR",
+      "product_name": "POCO C95 Pro 4G Smartphone 8GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
       "currency": "EUR",
-      "price": 649.0,
-      "timestamp": "2026-11-28 15:48:38",
-      "is_official": true
+      "price": 256.88,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "POCO X8 Pro",
-      "platform": "Mi Store (FR)",
-      "country_code": "FR",
+      "product_name": "REDMI 17 128GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
       "currency": "EUR",
-      "price": 359.0,
-      "timestamp": "2026-11-28 15:48:48",
-      "is_official": true
+      "price": 179.0,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "Redmi Note 14 Pro 5G",
-      "platform": "Mi Store (FR)",
-      "country_code": "FR",
+      "product_name": "XIAOMI POCO C71 4G Smartphone Blue 4GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
       "currency": "EUR",
-      "price": 403.0,
-      "timestamp": "2026-11-28 15:49:39",
-      "is_official": true
+      "price": 169.99,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "Redmi Note 15 Pro 5G",
-      "platform": "Mi Store (FR)",
-      "country_code": "FR",
+      "product_name": "XIAOMI POCO C81 Pro 4G Smartphone 4 + 256 GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
       "currency": "EUR",
-      "price": 349.0,
-      "timestamp": "2026-11-28 15:48:17",
-      "is_official": true
-    },
-    {
-      "product_name": "Redmi Note 15 Pro+ 5G",
-      "platform": "Mi Store (FR)",
-      "country_code": "FR",
-      "currency": "EUR",
-      "price": 369.0,
-      "timestamp": "2026-11-28 15:48:28",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 15T",
-      "platform": "Mi Store (FR)",
-      "country_code": "FR",
-      "currency": "EUR",
-      "price": 553.0,
-      "timestamp": "2026-11-28 15:47:55",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 15T Pro",
-      "platform": "Mi Store (FR)",
-      "country_code": "FR",
-      "currency": "EUR",
-      "price": 1003.0,
-      "timestamp": "2026-11-28 15:48:06",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17 Ultra",
-      "platform": "Mi Store (FR)",
-      "country_code": "FR",
-      "currency": "EUR",
-      "price": 1503.0,
-      "timestamp": "2026-11-28 15:47:24",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T",
-      "platform": "Mi Store (FR)",
-      "country_code": "FR",
-      "currency": "EUR",
-      "price": 599.9,
-      "timestamp": "2026-11-28 15:47:33",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T Pro",
-      "platform": "Mi Store (FR)",
-      "country_code": "FR",
-      "currency": "EUR",
-      "price": 849.9,
-      "timestamp": "2026-11-28 15:47:43",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO X8 Pro Smartphone 12+512GB",
-      "platform": "Amazon.co.uk",
-      "country_code": "GB",
-      "currency": "GBP",
-      "price": 374.17,
-      "timestamp": "2026-11-28 15:44:46"
-    },
-    {
-      "product_name": "POCO X8 Pro Smartphone 8+256GB",
-      "platform": "Amazon.co.uk",
-      "country_code": "GB",
-      "currency": "GBP",
-      "price": 315.83,
-      "timestamp": "2026-11-28 15:44:46"
-    },
-    {
-      "product_name": "XIAOMI 17T Pro Smartphone 12+1024GB",
-      "platform": "Amazon.co.uk",
-      "country_code": "GB",
-      "currency": "GBP",
-      "price": 749.0,
-      "timestamp": "2026-11-28 15:44:46"
-    },
-    {
-      "product_name": "XIAOMI 17T Smartphone 12+512GB",
-      "platform": "Amazon.co.uk",
-      "country_code": "GB",
-      "currency": "GBP",
-      "price": 549.0,
-      "timestamp": "2026-11-28 15:44:46"
+      "price": 205.99,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
       "product_name": "XIAOMI POCO C81 Pro Smartphone 4+256GB",
-      "platform": "Amazon.co.uk",
-      "country_code": "GB",
-      "currency": "GBP",
-      "price": 90.83,
-      "timestamp": "2026-11-28 15:44:52"
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 119.9,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "XIAOMI POCO M7 Smartphone 8+256GB",
-      "platform": "Amazon.co.uk",
-      "country_code": "GB",
-      "currency": "GBP",
-      "price": 142.39,
-      "timestamp": "2026-11-28 15:44:46"
+      "product_name": "XIAOMI POCO F8 Ultra Smartphone 16+512GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 799.88,
+      "timestamp": "2026-11-29 15:45:46"
+    },
+    {
+      "product_name": "XIAOMI POCO M8 Pro 5G Smartphone 12GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 365.0,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
       "product_name": "XIAOMI POCO M8 Pro Smartphone 12+512GB",
-      "platform": "Amazon.co.uk",
-      "country_code": "GB",
-      "currency": "GBP",
-      "price": 254.92,
-      "timestamp": "2026-11-28 15:44:46"
-    },
-    {
-      "product_name": "XIAOMI Poco M8 Smartphone 8+256GB",
-      "platform": "Amazon.co.uk",
-      "country_code": "GB",
-      "currency": "GBP",
-      "price": 149.17,
-      "timestamp": "2026-11-28 15:44:52"
-    },
-    {
-      "product_name": "XIAOMI REDMI A7 Pro Smartphone 4+128GB",
-      "platform": "Amazon.co.uk",
-      "country_code": "GB",
-      "currency": "GBP",
-      "price": 82.5,
-      "timestamp": "2026-11-28 15:44:46"
-    },
-    {
-      "product_name": "XIAOMI REDMI A7 Pro Smartphone 4+64GB",
-      "platform": "Amazon.co.uk",
-      "country_code": "GB",
-      "currency": "GBP",
-      "price": 99.17,
-      "timestamp": "2026-11-28 15:44:52"
-    },
-    {
-      "product_name": "POCO F7",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 449.9,
-      "timestamp": "2026-11-28 15:53:38",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO F7 Pro",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 499.9,
-      "timestamp": "2026-11-28 15:53:49",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO F8 Ultra",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 649.9,
-      "timestamp": "2026-11-28 15:53:17",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO X8 Pro",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 369.9,
-      "timestamp": "2026-11-28 15:53:26",
-      "is_official": true
-    },
-    {
-      "product_name": "REDMI Note 17 Smartphone 4+128GB",
-      "platform": "Amazon.it",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 154.92,
-      "timestamp": "2026-11-28 15:42:43"
-    },
-    {
-      "product_name": "Redmi Note 10S Smartphone RAM 6 GB",
-      "platform": "Amazon.it",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 173.98,
-      "timestamp": "2026-11-28 15:42:43"
-    },
-    {
-      "product_name": "Redmi Note 14 Pro 5G",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 399.9,
-      "timestamp": "2026-11-28 15:54:00",
-      "is_official": true
-    },
-    {
-      "product_name": "Redmi Note 15 Pro 5G",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 449.9,
-      "timestamp": "2026-11-28 15:52:57",
-      "is_official": true
-    },
-    {
-      "product_name": "Redmi Note 15 Pro+ 5G",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 399.9,
-      "timestamp": "2026-11-28 15:53:07",
-      "is_official": true
-    },
-    {
-      "product_name": "XIAOMI 17T Smartphone 12+256GB",
-      "platform": "Amazon.it",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 450.74,
-      "timestamp": "2026-11-28 15:42:43"
-    },
-    {
-      "product_name": "XIAOMI REDMI A7 Pro Smartphone 4+128GB",
-      "platform": "Amazon.it",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 122.94,
-      "timestamp": "2026-11-28 15:42:43"
-    },
-    {
-      "product_name": "Xiaomi 15T",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 699.9,
-      "timestamp": "2026-11-28 15:52:31",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 15T Pro",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 799.9,
-      "timestamp": "2026-11-28 15:52:42",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17 Ultra",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 1299.9,
-      "timestamp": "2026-11-28 15:51:57",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 549.9,
-      "timestamp": "2026-11-28 15:52:09",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T Pro",
-      "platform": "Mi Store (IT)",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 799.9,
-      "timestamp": "2026-11-28 15:52:18",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T Smartphone 12+512GB",
-      "platform": "Amazon.it",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 672.94,
-      "timestamp": "2026-11-28 15:42:43"
-    },
-    {
-      "product_name": "Xiaomi POCO C75 4G Smartphone 6+128GB",
-      "platform": "Amazon.it",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 173.0,
-      "timestamp": "2026-11-28 15:42:43"
-    },
-    {
-      "product_name": "Xiaomi POCO F8 Pro Smartphone 12+512 GB",
-      "platform": "Amazon.it",
-      "country_code": "IT",
-      "currency": "EUR",
-      "price": 458.93,
-      "timestamp": "2026-11-28 15:42:43"
-    },
-    {
-      "product_name": "POCO F7",
-      "platform": "Mi Store (NL)",
-      "country_code": "NL",
-      "currency": "EUR",
-      "price": 349.9,
-      "timestamp": "2026-11-28 15:55:46",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO F7 Pro",
-      "platform": "Mi Store (NL)",
-      "country_code": "NL",
-      "currency": "EUR",
-      "price": 429.9,
-      "timestamp": "2026-11-28 15:55:56",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO F8 Ultra",
-      "platform": "Mi Store (NL)",
-      "country_code": "NL",
-      "currency": "EUR",
-      "price": 829.99,
-      "timestamp": "2026-11-28 15:55:27",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO X8 Pro",
-      "platform": "Mi Store (NL)",
+      "platform": "Amazon.nl",
       "country_code": "NL",
       "currency": "EUR",
       "price": 299.9,
-      "timestamp": "2026-11-28 15:55:37",
-      "is_official": true
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "Redmi Note 14 Pro 5G",
-      "platform": "Mi Store (NL)",
+      "product_name": "XIAOMI POCO X8 Pro MAX Smartphone 12+512GB",
+      "platform": "Amazon.nl",
       "country_code": "NL",
       "currency": "EUR",
-      "price": 399.9,
-      "timestamp": "2026-11-28 15:56:07",
-      "is_official": true
+      "price": 409.9,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "Redmi Note 15 Pro 5G",
-      "platform": "Mi Store (NL)",
+      "product_name": "XIAOMI POCO X8 Pro Max 5G Smartphone 12GB",
+      "platform": "Amazon.nl",
       "country_code": "NL",
       "currency": "EUR",
-      "price": 399.9,
-      "timestamp": "2026-11-28 15:55:04",
-      "is_official": true
+      "price": 541.49,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "Redmi Note 15 Pro+ 5G",
-      "platform": "Mi Store (NL)",
+      "product_name": "XIAOMI POCO X8 Pro Smartphone 8+256GB",
+      "platform": "Amazon.nl",
       "country_code": "NL",
       "currency": "EUR",
-      "price": 499.9,
-      "timestamp": "2026-11-28 15:55:13",
-      "is_official": true
+      "price": 299.9,
+      "timestamp": "2026-11-29 15:45:49"
     },
     {
-      "product_name": "Xiaomi 15T",
-      "platform": "Mi Store (NL)",
+      "product_name": "XIAOMI REDMI A7 Pro Smartphone 4+128GB",
+      "platform": "Amazon.nl",
       "country_code": "NL",
       "currency": "EUR",
-      "price": 649.9,
-      "timestamp": "2026-11-28 15:54:45",
-      "is_official": true
+      "price": 149.0,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "Xiaomi 15T Pro",
-      "platform": "Mi Store (NL)",
+      "product_name": "XIAOMI REDMI A7 Pro Smartphone 4+64GB",
+      "platform": "Amazon.nl",
       "country_code": "NL",
       "currency": "EUR",
-      "price": 799.9,
-      "timestamp": "2026-11-28 15:54:54",
-      "is_official": true
+      "price": 129.9,
+      "timestamp": "2026-11-29 15:45:49"
     },
     {
-      "product_name": "Xiaomi 17 Ultra",
-      "platform": "Mi Store (NL)",
+      "product_name": "XIAOMI REDMI Note 15 5G Smartphone 8+256GB",
+      "platform": "Amazon.nl",
       "country_code": "NL",
       "currency": "EUR",
-      "price": 1699.9,
-      "timestamp": "2026-11-28 15:54:12",
-      "is_official": true
+      "price": 299.9,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "Xiaomi 17T",
-      "platform": "Mi Store (NL)",
+      "product_name": "XIAOMI Redmi 15C 4G Smartphone 4GB",
+      "platform": "Amazon.nl",
       "country_code": "NL",
       "currency": "EUR",
-      "price": 599.9,
-      "timestamp": "2026-11-28 15:54:23",
-      "is_official": true
+      "price": 149.27,
+      "timestamp": "2026-11-29 15:45:49"
     },
     {
-      "product_name": "Xiaomi 17T Pro",
-      "platform": "Mi Store (NL)",
+      "product_name": "XIAOMI Redmi POCO X8 5G Smartphone 6GB",
+      "platform": "Amazon.nl",
       "country_code": "NL",
       "currency": "EUR",
-      "price": 799.9,
-      "timestamp": "2026-11-28 15:54:34",
-      "is_official": true
+      "price": 308.88,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "POCO F7",
-      "platform": "Mi Store (PL)",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 1399.0,
-      "timestamp": "2026-11-28 15:58:04",
-      "is_official": true
+      "product_name": "Xiaomi 17T Smartphone 12+256GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 499.0,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "POCO F7 Pro",
-      "platform": "Mi Store (PL)",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 2399.0,
-      "timestamp": "2026-11-28 15:58:13",
-      "is_official": true
+      "product_name": "Xiaomi POCO C71 4G Smartphone 4GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 169.0,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "POCO F8 Ultra",
-      "platform": "Mi Store (PL)",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 2599.0,
-      "timestamp": "2026-11-28 15:57:45",
-      "is_official": true
+      "product_name": "Xiaomi POCO C81 Pro Smartphone 4 + 128 GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 169.99,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "POCO X8 Pro",
-      "platform": "Mi Store (PL)",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 1699.0,
-      "timestamp": "2026-11-28 15:57:55",
-      "is_official": true
+      "product_name": "Xiaomi POCO F2 Pro 5G Smartphone 6GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 222.99,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "Redmi Note 14 Pro 5G",
-      "platform": "Mi Store (PL)",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 1469.0,
-      "timestamp": "2026-11-28 15:58:23",
-      "is_official": true
+      "product_name": "Xiaomi POCO X8 5G Smartphone 6GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 309.0,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "Redmi Note 15 Pro 5G",
-      "platform": "Mi Store (PL)",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 1259.0,
-      "timestamp": "2026-11-28 15:57:24",
-      "is_official": true
+      "product_name": "Xiaomi Poco C71 128GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 157.99,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "Redmi Note 15 Pro+ 5G",
-      "platform": "Mi Store (PL)",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 1399.0,
-      "timestamp": "2026-11-28 15:57:33",
-      "is_official": true
+      "product_name": "Xiaomi Poco F6 5G 12GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 574.69,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "XIAOMI Redmi 15 Smartfon 6 + 128 GB",
-      "platform": "Amazon.pl",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 891.99,
-      "timestamp": "2026-11-28 15:44:06"
+      "product_name": "Xiaomi Poco M6 Pro 256GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 301.09,
+      "timestamp": "2026-11-29 15:45:46"
     },
     {
-      "product_name": "XIAOMI Redmi 9C 2 GB",
-      "platform": "Amazon.pl",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 526.77,
-      "timestamp": "2026-11-28 15:44:06"
+      "product_name": "Xiaomi Redmi 13C 5G 4GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 115.69,
+      "timestamp": "2026-11-29 15:45:49"
     },
     {
-      "product_name": "XIAOMI Redmi A5 Smartfon 4 GB",
-      "platform": "Amazon.pl",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 670.99,
-      "timestamp": "2026-11-28 15:44:06"
+      "product_name": "Xiaomi Redmi 15c 4+128GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 176.18,
+      "timestamp": "2026-11-29 15:45:49"
     },
     {
-      "product_name": "XIAOMI Smartfon Redmi 15-4G 8 + 256 GB",
-      "platform": "Amazon.pl",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 1046.99,
-      "timestamp": "2026-11-28 15:44:06"
+      "product_name": "Xiaomi Redmi 9C Smartphone 2GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 116.15,
+      "timestamp": "2026-11-29 15:45:49"
     },
     {
-      "product_name": "Xiaomi 15T",
-      "platform": "Mi Store (PL)",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 2999.0,
-      "timestamp": "2026-11-28 15:56:44",
-      "is_official": true
+      "product_name": "Xiaomi Redmi A5 3+64GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 141.99,
+      "timestamp": "2026-11-29 15:45:49"
     },
     {
-      "product_name": "Xiaomi 17 Ultra",
-      "platform": "Mi Store (PL)",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 5699.0,
-      "timestamp": "2026-11-28 15:56:17",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T",
-      "platform": "Mi Store (PL)",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 2299.0,
-      "timestamp": "2026-11-28 15:56:26",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T Pro",
-      "platform": "Mi Store (PL)",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 2899.0,
-      "timestamp": "2026-11-28 15:56:35",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi Redmi A5 4G Midnight Black 4 + 128 GB",
-      "platform": "Amazon.pl",
-      "country_code": "PL",
-      "currency": "PLN",
-      "price": 670.99,
-      "timestamp": "2026-11-28 15:44:06"
-    },
-    {
-      "product_name": "POCO F7",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 1849.99,
-      "timestamp": "2026-11-28 16:00:06",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO F7 Pro",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 2999.99,
-      "timestamp": "2026-11-28 16:00:18",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO F8 Ultra",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 3599.99,
-      "timestamp": "2026-11-28 15:59:45",
-      "is_official": true
-    },
-    {
-      "product_name": "POCO X8 Pro",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 1899.99,
-      "timestamp": "2026-11-28 15:59:57",
-      "is_official": true
-    },
-    {
-      "product_name": "Redmi Note 14 Pro 5G",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 1999.99,
-      "timestamp": "2026-11-28 16:00:27",
-      "is_official": true
-    },
-    {
-      "product_name": "Redmi Note 15 Pro 5G",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 1599.99,
-      "timestamp": "2026-11-28 15:59:24",
-      "is_official": true
-    },
-    {
-      "product_name": "Redmi Note 15 Pro+ 5G",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 1749.99,
-      "timestamp": "2026-11-28 15:59:35",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 15T",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 1799.99,
-      "timestamp": "2026-11-28 15:59:04",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 15T Pro",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 3499.99,
-      "timestamp": "2026-11-28 15:59:14",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17 Ultra",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 7199.99,
-      "timestamp": "2026-11-28 15:58:34",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 3599.99,
-      "timestamp": "2026-11-28 15:58:44",
-      "is_official": true
-    },
-    {
-      "product_name": "Xiaomi 17T Pro",
-      "platform": "Mi Store (RO)",
-      "country_code": "RO",
-      "currency": "RON",
-      "price": 4399.99,
-      "timestamp": "2026-11-28 15:58:54",
-      "is_official": true
+      "product_name": "Xiaomi Redmi A7 Pro Smartphone 4 + 64 GB",
+      "platform": "Amazon.nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "price": 138.99,
+      "timestamp": "2026-11-29 15:45:49"
     }
   ]
 }
