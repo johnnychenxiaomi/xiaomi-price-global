@@ -1,29 +1,29 @@
-[2026-12-17 13:31:04] SCRAPINGBEE_KEY present: True (len=80)
-[2026-12-17 13:31:04] SCRAPINGBEE_KEY first 8: 540U1WLD
-[2026-12-17 13:33:43] Phase 1 done: 34 Amazon prices
-[2026-12-17 13:33:43]     ScrapingBee HTTP 401 for https://www.idealo.de/preisvergleich/ProductCategory/19116.html?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
+[2026-12-18 13:04:07] SCRAPINGBEE_KEY present: True (len=80)
+[2026-12-18 13:04:07] SCRAPINGBEE_KEY first 8: 540U1WLD
+[2026-12-18 13:07:35] Phase 1 done: 49 Amazon prices
+[2026-12-18 13:07:36]     ScrapingBee HTTP 401 for https://www.idealo.de/preisvergleich/ProductCategory/19116.html?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
 
-[2026-12-17 13:33:44]     ScrapingBee HTTP 401 for https://www.idealo.fr/cat/19116/smartphones.html?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
+[2026-12-18 13:07:36]     ScrapingBee HTTP 401 for https://www.idealo.fr/cat/19116/smartphones.html?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
 
-[2026-12-17 13:33:44]     ScrapingBee HTTP 401 for https://www.idealo.es/cat/19116/smartphones.html?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
+[2026-12-18 13:07:36]     ScrapingBee HTTP 401 for https://www.idealo.es/cat/19116/smartphones.html?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
 
-[2026-12-17 13:33:45]     ScrapingBee HTTP 401 for https://www.idealo.it/cat/19116/smartphones.html?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
+[2026-12-18 13:07:37]     ScrapingBee HTTP 401 for https://www.idealo.it/cat/19116/smartphones.html?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
 
-[2026-12-17 13:33:45]     ScrapingBee HTTP 401 for https://www.ceneo.pl/Smartfony;szukaj-Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
+[2026-12-18 13:07:37]     ScrapingBee HTTP 401 for https://www.ceneo.pl/Smartfony;szukaj-Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
 
-[2026-12-17 13:33:46]     ScrapingBee HTTP 401 for https://geizhals.at/?fs=Xiaomi&cat=umtsover: {"message":"Monthly API calls limit reached: 1000"}
+[2026-12-18 13:07:37]     ScrapingBee HTTP 401 for https://geizhals.at/?fs=Xiaomi&cat=umtsover: {"message":"Monthly API calls limit reached: 1000"}
 
-[2026-12-17 13:33:46]     ScrapingBee HTTP 401 for https://www.pricerunner.se/cl/36/Mobiltelefoner?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
+[2026-12-18 13:07:37]     ScrapingBee HTTP 401 for https://www.pricerunner.se/cl/36/Mobiltelefoner?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
 
-[2026-12-17 13:33:47]     ScrapingBee HTTP 401 for https://www.pricerunner.dk/cl/36/Mobiltelefoner?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
+[2026-12-18 13:07:38]     ScrapingBee HTTP 401 for https://www.pricerunner.dk/cl/36/Mobiltelefoner?q=Xiaomi: {"message":"Monthly API calls limit reached: 1000"}
 
-[2026-12-17 13:33:47]     ScrapingBee HTTP 401 for https://www.skroutz.gr/search?keyphrase=Xiaomi+smartphone: {"message":"Monthly API calls limit reached: 1000"}
+[2026-12-18 13:07:38]     ScrapingBee HTTP 401 for https://www.skroutz.gr/search?keyphrase=Xiaomi+smartphone: {"message":"Monthly API calls limit reached: 1000"}
 
-[2026-12-17 13:33:48]     ScrapingBee HTTP 401 for https://www.heureka.cz/?h%5Bfraze%5D=Xiaomi+smartphone: {"message":"Monthly API calls limit reached: 1000"}
+[2026-12-18 13:07:38]     ScrapingBee HTTP 401 for https://www.heureka.cz/?h%5Bfraze%5D=Xiaomi+smartphone: {"message":"Monthly API calls limit reached: 1000"}
 
-[2026-12-17 13:33:48] Phase 2 done: 0 aggregator prices, 10 API calls
-[2026-12-17 13:33:48]   Testing Playwright on https://www.mi.com/de/product/xiaomi-17-ultra
-[2026-12-17 13:34:02]   Test result: title=Xiaomi 17 Ultra | Alle technischen Daten und Featu, 1108450 bytes
-[2026-12-17 13:34:02]   Test OK: Xiaomi 17 Ultra = 1299.9 EUR
-[2026-12-17 14:00:44] Mi Store (Playwright): 112 prices (FREE)
-[2026-12-17 14:00:44] Phase 3 done: 112 Mi Store prices
+[2026-12-18 13:07:38] Phase 2 done: 0 aggregator prices, 10 API calls
+[2026-12-18 13:07:39]   Testing Playwright on https://www.mi.com/de/product/xiaomi-17-ultra
+[2026-12-18 13:07:57]   Test result: title=Xiaomi 17 Ultra | Alle technischen Daten und Featu, 1107937 bytes
+[2026-12-18 13:07:57]   Test OK: Xiaomi 17 Ultra = 1299.9 EUR
+[2026-12-18 13:37:21] Mi Store (Playwright): 110 prices (FREE)
+[2026-12-18 13:37:21] Phase 3 done: 110 Mi Store prices
